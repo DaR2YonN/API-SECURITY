@@ -1,0 +1,5 @@
+# Sanal ortam klasörü
+venv/
+
+# Python önbellek dosyaları
+__pycache__/
